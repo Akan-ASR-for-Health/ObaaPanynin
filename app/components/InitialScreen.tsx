@@ -42,7 +42,8 @@ const InitialScreen: React.FC<InitialScreenProps> = ({
         </View>
         <View style={styles.initialMessageContainer}>
           <Text style={styles.initialMessageText}>
-            Bisa me biribiara.{'\n'}Mewɔ ha sε merebeboa
+            {/* Bisa me biribiara.{'\n'}Mewɔ ha sε merebeboa */}
+            Kasa, na memma wo mmuaeɛ
           </Text>
         </View>
       </View>

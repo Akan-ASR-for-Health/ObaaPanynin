@@ -3,7 +3,7 @@ interface TranscriptionResponse {
 }
 
 class TranscriptionService {
-  private readonly baseUrl = 'https://h3vwf0fhff24pc-9090.proxy.runpod.net/transcribe/';
+  private readonly baseUrl = 'https://619td4igjhavqo-9090.proxy.runpod.net/transcribe/';
 
   async transcribeAudio(audioUri: string): Promise<string | null> {
     try {

@@ -24,7 +24,7 @@ interface WebSocketHookReturn {
   getMessageTranslation: (messageId: string) => string | null;
 }
 
-const WEBSOCKET_URL = 'wss://h3vwf0fhff24pc-9090.proxy.runpod.net/chat';
+const WEBSOCKET_URL = 'wss://619td4igjhavqo-9090.proxy.runpod.net/chat';
 
 export const useWebSocket = (): WebSocketHookReturn => {
   const [socket, setSocket] = useState<WebSocket | null>(null);

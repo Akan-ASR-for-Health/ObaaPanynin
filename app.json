@@ -2,7 +2,7 @@
   "expo": {
     "name": "ObaaPanyin",
     "slug": "ObaaPanyin",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
     "scheme": "obaapanyin",
@@ -12,8 +12,10 @@
       "supportsTablet": true,
       "infoPlist": {
         "NSMicrophoneUsageDescription": "This app needs access to your microphone to record voice messages for the health chatbot.",
-        "NSCameraUsageDescription": "This app may need camera access for future features."
-      }
+        "NSCameraUsageDescription": "This app may need camera access for future features.",
+        "ITSAppUsesNonExemptEncryption": false
+      },
+      "bundleIdentifier": "com.HCI.ObaaPanyin"
     },
     "android": {
       "adaptiveIcon": {
@@ -26,7 +28,9 @@
         "RECORD_AUDIO",
         "MODIFY_AUDIO_SETTINGS",
         "INTERNET",
-        "ACCESS_NETWORK_STATE"
+        "ACCESS_NETWORK_STATE",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.MODIFY_AUDIO_SETTINGS"
       ]
     },
     "web": {
@@ -58,7 +62,7 @@
     "extra": {
       "router": {},
       "eas": {
-        "projectId": "f1f8935c-9197-4fc6-bf0a-8b1dafcf1f0b"
+        "projectId": "d85d7c8a-debc-4ed3-91d3-7091cb1c38d1"
       }
     }
   }

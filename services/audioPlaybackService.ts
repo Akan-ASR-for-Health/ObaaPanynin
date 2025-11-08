@@ -209,7 +209,7 @@ class AudioPlaybackService {
 
   // Play audio from the WebSocket response
   async playBotResponse(audioUrl: string, onComplete?: () => void): Promise<boolean> {
-    const fullUrl = `https://h3vwf0fhff24pc-9090.proxy.runpod.net${audioUrl}`;
+    const fullUrl = `https://619td4igjhavqo-9090.proxy.runpod.net${audioUrl}`;
     console.log('🤖 Playing bot response audio:', fullUrl);
     console.log('📞 Registering completion callback:', !!onComplete);
     

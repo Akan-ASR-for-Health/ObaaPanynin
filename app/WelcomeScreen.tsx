@@ -1,14 +1,14 @@
 import { useRouter } from 'expo-router';
 import React, { useState } from 'react';
 import {
-    Image,
-    SafeAreaView,
-    ScrollView,
-    StatusBar,
-    StyleSheet,
-    Text,
-    TouchableOpacity,
-    View,
+  Image,
+  SafeAreaView,
+  ScrollView,
+  StatusBar,
+  StyleSheet,
+  Text,
+  TouchableOpacity,
+  View,
 } from 'react-native';
 
 const WelcomeScreen = () => {
@@ -51,7 +51,7 @@ const WelcomeScreen = () => {
             />
           </View>
           <Text style={styles.title}>
-            {showEnglish ? 'Welcome to Obaa Panyin' : 'Akwaaba wo Obaa Panyin'}
+            {showEnglish ? 'Welcome to Obaa Panyin' : 'Akwaaba wo Ɔbaa Panyin'}
           </Text>
         </View>
 
@@ -59,21 +59,21 @@ const WelcomeScreen = () => {
         <View style={styles.mainContent}>
           <Text style={styles.description}>
             {showEnglish 
-              ? 'Your Akan voice companion for pregnancy and newborn care. Ask by speaking and hear spoken answers.'
-              : 'Wo Akan-kasa boafo ma awo-ntoasoo ne awoakyre. Ka wo asemmisa na tie mmuaee.'
+              ? 'Chat with your voice-Akan in, Akan out. Safe, simple, culturally aware guidance for every step of the motherhood journey.'
+              : 'Kasa kyerɛ me. Ɛnyɛ den, ehu bia nim. Meyi w’ano sɛnea Ghana mmra no kyerɛ, na ɛbɛboa wo!'
             }
           </Text>
 
           <TouchableOpacity onPress={handleSeeTranslation} style={styles.translationButton}>
             <Text style={styles.translationText}>
-              {showEnglish ? 'Hwe Wa Twi Mu' : 'See English translation'}
+              {showEnglish ? 'Kan no Akan Mu' : 'See English translation'}
             </Text>
           </TouchableOpacity>
         </View>
 
         {/* Privacy Notice */}
         <View style={styles.noticeContainer}>
-          <View style={styles.noticeItem}>
+          {/* <View style={styles.noticeItem}>
             <View style={styles.iconWrapper}>
               <Image
                 source={require('../assets/images/lock.png')} 
@@ -94,7 +94,7 @@ const WelcomeScreen = () => {
                 }
               </Text>
             </View>
-          </View>
+          </View> */}
 
           <View style={styles.noticeItem}>
             <View style={styles.iconWrapper}>
@@ -106,14 +106,14 @@ const WelcomeScreen = () => {
             <View style={styles.noticeContent}>
               <Text style={styles.noticeTitle}>
                 {showEnglish
-                  ? "This doesn't replace medical care."
-                  : 'Ɛnyɛ ayaresabea.'
+                  ? "General Notice"
+                  : "Nkaebɔ"
                 }
               </Text>
               <Text style={styles.noticeDescription}>
                 {showEnglish
-                  ? 'If you have symptoms or concerns, contact a midwife/doctor or visit a health facility.'
-                  : 'Sɛ wohia dɔkota, anaa wohu simptom a, frɛ wo midwife/dɔkotani anaa ko ayaresabea ntem.'
+                  ? 'Designed for Akan speakers in Ghana, Ɔbaa Payin delivers culturally sensitive, guideline-aligned advice. It does not replace professional care; seek a clinician for emergencies.'
+                  : 'W’ayɛ ama Akanfoɔ a wɔwɔ Ghana. Ɔbaa Payin de afutu brɛ wo sɛ wo yɔnko. Bɔ mmɔden kɔ ayaresabea ɛbɛn wo, anaa sɛ, kɔhunu dɔkota na wɔnhwɛ wo!'
                 }
               </Text>
               {showEnglish && (
@@ -138,16 +138,10 @@ const WelcomeScreen = () => {
           <Text style={styles.termsText}>
             {showEnglish 
               ? <>
-                  By continuing, you agree to our{' '}
-                  <Text style={styles.linkText} onPress={handleTermsPress}>Terms</Text>
-                  {' '}and have read our{' '}
-                  <Text style={styles.linkText} onPress={handlePrivacyPress}>Privacy Policy</Text>
+                  By continuing, you agree to our General Notice
                 </>
               : <>
-                  Wɔtoa so a, wopene yɛn{' '}
-                  <Text style={styles.linkText} onPress={handleTermsPress}>Terms</Text>
-                  {' '}so na wokenkan yɛn{' '}
-                  <Text style={styles.linkText} onPress={handlePrivacyPress}>Privacy Policy</Text>
+                  Wo toa so a, ɛkyerɛ sɛ, w’akan na w’agye nkaebɔ no ato mu
                 </>
             }
           </Text>

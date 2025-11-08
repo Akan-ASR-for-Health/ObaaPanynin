@@ -52,7 +52,7 @@ export default function SplashScreen() {
                       />
                     </View>
 
-          <Text style={styles.title}>Obaa Panyin</Text>
+          <Text style={styles.title}>Ɔbaa Panyin</Text>
         </View>
 
         
@@ -63,8 +63,15 @@ export default function SplashScreen() {
               Powered by <Text style={styles.highlightText}>DCS-HCI Lab</Text>
             </Text>
             <Text style={styles.creditText}>
-              Sponsored by <Text style={styles.highlightText}>BANGA</Text> &
-              Google gift
+              Sponsored by <Text style={styles.highlightText}>BANGA</Text> &{' '}
+              <Text>
+                <Text style={{ color: '#4285F4', fontWeight: '600' }}>G</Text>
+                <Text style={{ color: '#EA4335', fontWeight: '600' }}>o</Text>
+                <Text style={{ color: '#FBBC05', fontWeight: '600' }}>o</Text>
+                <Text style={{ color: '#34A853', fontWeight: '600' }}>g</Text>
+                <Text style={{ color: '#EA4335', fontWeight: '600' }}>l</Text>
+                <Text style={{ color: '#4285F4', fontWeight: '600' }}>e</Text>
+              </Text> gift
             </Text>
           </View>
         </View>

@@ -54,7 +54,7 @@ interface TranslationResponse {
 }
 
 class TranslationService {
-  private readonly baseUrl = 'https://h3vwf0fhff24pc-9090.proxy.runpod.net/translate/';
+  private readonly baseUrl = 'https://619td4igjhavqo-9090.proxy.runpod.net/translate/';
 
   async translateText(
     text: string,
