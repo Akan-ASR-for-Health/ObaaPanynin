@@ -138,10 +138,12 @@ const WelcomeScreen = () => {
           <Text style={styles.termsText}>
             {showEnglish 
               ? <>
-                  By continuing, you agree to our General Notice
+                  By continuing, you agree to our{' '}
+                  <Text style={styles.linkText}>General Notice </Text>
                 </>
               : <>
-                  Wo toa so a, ɛkyerɛ sɛ, w’akan na w’agye nkaebɔ no ato mu
+                  Wo toa so a, ɛkyerɛ sɛ, w’akan na w’agye{' '} 
+                  <Text style={styles.linkText}>Nkaebɔ</Text>{' '} no ato mu
                 </>
             }
           </Text>

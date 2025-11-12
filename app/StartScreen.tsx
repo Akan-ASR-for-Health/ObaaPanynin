@@ -208,14 +208,20 @@ const ChatScreen: React.FC = () => {
   const handleKeyboardPress = useCallback(() => {
     if (currentState === 'initial') {
       setCurrentState('chat');
-    }
-    setShowKeyboard(!showKeyboard);
-    if (!showKeyboard) {
+      // Give extra time for state transition when coming from initial screen
+      setShowKeyboard(true);
       setTimeout(() => {
         textInputRef.current?.focus();
-      }, 100);
+      }, 200);
     } else {
-      textInputRef.current?.blur();
+      setShowKeyboard(!showKeyboard);
+      if (!showKeyboard) {
+        setTimeout(() => {
+          textInputRef.current?.focus();
+        }, 100);
+      } else {
+        textInputRef.current?.blur();
+      }
     }
   }, [currentState, showKeyboard]);
 

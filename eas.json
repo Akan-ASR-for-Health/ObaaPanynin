@@ -1,5 +1,11 @@
 {
   "build": {
+    "development": {
+      "android": {
+        "buildType": "app-bundle",
+        "autoIncrement": true
+      }
+    },
     "preview": {
       "android": {
         "buildType": "apk"
@@ -17,5 +23,8 @@
       "distribution": "internal"
     },
     "production": {}
+  },
+  "cli": {
+    "appVersionSource": "remote"
   }
 }
